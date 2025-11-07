@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|c:\\users\\winner\\source\\repos\\consoleapp16\\consoleapp16\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|solutionrelative:consoleapp16\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|c:\\users\\winner\\source\\repos\\consoleapp16\\consoleapp16\\pushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|solutionrelative:consoleapp16\\pushnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|c:\\users\\winner\\source\\repos\\consoleapp16\\consoleapp16\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|solutionrelative:consoleapp16\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|c:\\users\\winner\\source\\repos\\consoleapp16\\consoleapp16\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|solutionrelative:consoleapp16\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|c:\\users\\winner\\source\\repos\\consoleapp16\\consoleapp16\\notifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8995F47F-2440-415D-B93E-C5A3D6624A23}|ConsoleApp16\\ConsoleApp16.csproj|solutionrelative:consoleapp16\\notifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PushNotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\PushNotificationService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp16\\PushNotificationService.cs",
+              "ToolTip": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\PushNotificationService.cs*",
+              "RelativeToolTip": "ConsoleApp16\\PushNotificationService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:39:10.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SMSService.cs",
+              "DocumentMoniker": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\SMSService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp16\\SMSService.cs",
+              "ToolTip": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\SMSService.cs*",
+              "RelativeToolTip": "ConsoleApp16\\SMSService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:38:52.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\EmailService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp16\\EmailService.cs",
+              "ToolTip": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\EmailService.cs*",
+              "RelativeToolTip": "ConsoleApp16\\EmailService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:38:31.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Notifier.cs",
+              "DocumentMoniker": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\Notifier.cs",
+              "RelativeDocumentMoniker": "ConsoleApp16\\Notifier.cs",
+              "ToolTip": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\Notifier.cs*",
+              "RelativeToolTip": "ConsoleApp16\\Notifier.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:38:14.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp16\\Program.cs",
+              "ToolTip": "C:\\Users\\WINNER\\source\\repos\\ConsoleApp16\\ConsoleApp16\\Program.cs*",
+              "RelativeToolTip": "ConsoleApp16\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:32:32.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
